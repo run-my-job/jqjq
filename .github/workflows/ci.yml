@@ -1,15 +1,11 @@
 name: CI
 
-on:
-  push:
-    branches:
-      - "master"
-  pull_request:
+on: push
 
 jobs:
   test-jq:
     name: Run tests with jq
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - run: |
@@ -19,7 +15,7 @@ jobs:
 
   test-jqjq-jq:
     name: Run tests with jqjq using jq
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - run: |
@@ -29,7 +25,7 @@ jobs:
 
   test-jqjq-gojq:
     name: Run tests with jqjq using gojq
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - run: |
@@ -39,7 +35,7 @@ jobs:
 
   test-jqjq-jaq:
     name: Run tests with jqjq using jaq
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - run: |
